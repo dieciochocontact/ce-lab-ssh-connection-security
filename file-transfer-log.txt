@@ -1,0 +1,9 @@
+# File Transfer Log
+
+## Copy TO Instance
+Command: scp test-file.txt bootcamp-web:~/
+Result: SUCCESS - File transferred (24 bytes)
+
+## Verify on Instance
+Command: ssh bootcamp-web "cat ~/test-file.txt"
+Result: SUCCESS - Output: "Hello from my computer!"

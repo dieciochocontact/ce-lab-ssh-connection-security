@@ -1,0 +1,6 @@
+# Security Group Test Results
+
+Test 1 - SSH (port 22): PASS - Connected successfully
+Test 2 - HTTP (port 80): PASS - HTTP 200 OK from Apache
+Test 3 - Ping (ICMP): PASS - 100% packet loss (blocked as expected)
+Test 4 - MySQL (port 3306): PASS - Connection timed out (blocked as expected)

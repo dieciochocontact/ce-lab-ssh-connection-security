@@ -1,0 +1,9 @@
+# Week 2 EC2 Instance
+Host bootcamp-web
+    HostName 44.192.42.248
+    User ec2-user
+    IdentityFile ~/claveoreja.pem
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+    TCPKeepAlive yes
+    Compression yes
